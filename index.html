@@ -1,0 +1,311 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Exercícios de HTML e CSS | Samuel Filgueira</title>
+  <meta name="description" content="Exercícios de HTML5 e CSS3 feitos por Samuel Filgueira, estudante de front-end, durante o curso do professor Gustavo Guanabara. Abra cada página e veja funcionando.">
+  <meta name="author" content="Samuel Isaac Rodriguez Filgueira">
+  <meta name="theme-color" content="#f4f8fc">
+  <link rel="canonical" href="https://samuelfilgueiradev.github.io/exercicios-html-css-guanabara/">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ctext y='.9em' font-size='90'%3E%F0%9F%93%93%3C/text%3E%3C/svg%3E">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="pt_BR">
+  <meta property="og:title" content="Exercícios de HTML e CSS | Samuel Filgueira">
+  <meta property="og:description" content="Meus estudos de HTML5 e CSS3, uma página por exercício.">
+  <meta property="og:url" content="https://samuelfilgueiradev.github.io/exercicios-html-css-guanabara/">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "CollectionPage",
+    "name": "Exercícios de HTML e CSS",
+    "description": "Exercícios de HTML5 e CSS3 feitos durante o curso do professor Gustavo Guanabara.",
+    "inLanguage": "pt-BR",
+    "url": "https://samuelfilgueiradev.github.io/exercicios-html-css-guanabara/",
+    "author": {
+      "@type": "Person",
+      "name": "Samuel Isaac Rodriguez Filgueira",
+      "sameAs": ["https://www.linkedin.com/in/samuelfilgueira", "https://github.com/samuelfilgueiradev"]
+    }
+  }
+  </script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible:ital,wght@0,400;0,700;1,400&display=swap">
+  <style>
+    :root {
+      --tinta: #16233a;
+      --suave: #4a5a73;
+      --papel: #f4f8fc;
+      --quadro: #95c0f3;
+      --linha: #c4d4e8;
+      --marca: #cacaca;
+      --link: #0b4fb3;
+    }
+    * { 
+      padding: 0;
+      margin: 0;
+      box-sizing: border-box;
+    }
+    body {
+      margin: 0;
+      color: var(--tinta);
+      font: 1.0625rem/1.6 "Atkinson Hyperlegible", system-ui, sans-serif;
+      background-color: #ffffff;
+      background-image:
+        linear-gradient(var(--quadro) 1px, transparent 1px),
+        linear-gradient(90deg, var(--quadro) 1px, transparent 1px);
+      background-size: 28px 28px;
+    }
+    .folha {
+      max-width: 46rem;
+      margin: 0 auto;
+      padding: 3rem 1.5rem 2rem;
+      min-height: 100vh;
+      background: var(--papel);
+      border-left: 3px solid var(--tinta);
+    }
+    h1 { margin: 0 0 .75rem; font-size: clamp(2rem, 6vw, 3rem); line-height: 1.1; }
+    h2 { margin: 2.75rem 0 .25rem; font-size: 1.5rem; line-height: 1.2; }
+    h3 { margin: 0; font-size: 1.0625rem; line-height: 1.35; }
+    p { margin: 0; }
+    .intro { max-width: 60ch; color: var(--suave); }
+    .situacao { color: var(--suave); }
+    ol { list-style: none; margin: 1rem 0 0; padding: 0; }
+    li {
+      display: grid;
+      grid-template-columns: 5rem 1fr;
+      gap: 1rem;
+      padding: .9rem 0;
+      border-top: 1px solid var(--linha);
+    }
+    code {
+      align-self: start;
+      justify-self: start;
+      padding: 0 .4em;
+      font-family: inherit;
+      font-size: .95rem;
+      font-weight: 700;
+      background: var(--marca);
+    }
+    li p { max-width: 60ch; color: var(--suave); }
+    .paginas { margin-top: .35rem; }
+    .paginas a { margin-right: .75rem; }
+    a { color: var(--link); text-underline-offset: .2em; }
+    a:hover { color: var(--tinta); }
+    a:focus-visible { outline: 3px solid var(--tinta); outline-offset: 3px; }
+    footer { margin-top: 3rem; padding-top: 1.25rem; border-top: 1px solid var(--linha); color: var(--suave); font-size: .95rem; }
+    footer p + p { margin-top: .5rem; }
+    @media (max-width: 32rem) {
+      li { grid-template-columns: 1fr; gap: .4rem; }
+    }
+  </style>
+</head>
+<body>
+  <div class="folha">
+    <header>
+      <h1>Exercícios de HTML e CSS</h1>
+      <p class="intro">Meus estudos do curso do professor Gustavo Guanabara. São 24 exercícios, e cada título abre a página que eu escrevi, funcionando.</p>
+    </header>
+
+    <main>
+      <section aria-labelledby="modulo1">
+        <h2 id="modulo1">Módulo 1: HTML5 e primeiros passos no CSS</h2>
+        <p class="situacao">Concluído.</p>
+        <ol>
+      <li>
+        <code>ex001</code>
+        <div>
+          <h3><a href="HTML%20E%20CSS/exercicios/ex001%20-%20M1/index.html">Parágrafos e quebras de linha</a></h3>
+          <p>Parágrafos, quebras de linha, símbolos especiais e emojis.</p>
+        </div>
+      </li>
+      <li>
+        <code>ex002</code>
+        <div>
+          <h3><a href="HTML%20E%20CSS/exercicios/ex002/index.html">Imagens na página</a></h3>
+          <p>Como colocar imagens numa página e carregá-las do jeito certo.</p>
+        </div>
+      </li>
+      <li>
+        <code>ex002b</code>
+        <div>
+          <h3><a href="HTML%20E%20CSS/exercicios/ex002b/index.html">Desafio do mapa-múndi</a></h3>
+          <p>Montar uma página só com imagens de mapas.</p>
+        </div>
+      </li>
+      <li>
+        <code>ex003</code>
+        <div>
+          <h3><a href="HTML%20E%20CSS/exercicios/ex003/index.html">Favicon</a></h3>
+          <p>O ícone pequeno que aparece na aba do navegador.</p>
+        </div>
+      </li>
+      <li>
+        <code>ex005</code>
+        <div>
+          <h3><a href="HTML%20E%20CSS/exercicios/ex005/index.html">Hierarquia de títulos</a></h3>
+          <p>Títulos de h1 a h6, numa página sobre Portugal.</p>
+        </div>
+      </li>
+      <li>
+        <code>ex006</code>
+        <div>
+          <h3><a href="HTML%20E%20CSS/exercicios/ex006/index.html">Semântica e tags obsoletas</a></h3>
+          <p>Uma página com tags semânticas do HTML5 e outra em HTML4, com tags que não se usam mais.</p>
+        <p class="paginas">Páginas deste exercício: <a href="HTML%20E%20CSS/exercicios/ex006/index.html">Semântica</a> <a href="HTML%20E%20CSS/exercicios/ex006/html4.html">HTML4</a></p>
+        </div>
+      </li>
+      <li>
+        <code>ex007</code>
+        <div>
+          <h3><a href="HTML%20E%20CSS/exercicios/ex007/index.html">Formatação de textos</a></h3>
+          <p>Negrito, itálico e as principais formas de formatar um texto.</p>
+        </div>
+      </li>
+      <li>
+        <code>ex008b</code>
+        <div>
+          <h3><a href="HTML%20E%20CSS/exercicios/ex008b/index.html">Outras formatações</a></h3>
+          <p>Abreviações (abbr) e citações (blockquote).</p>
+        </div>
+      </li>
+      <li>
+        <code>ex009</code>
+        <div>
+          <h3><a href="HTML%20E%20CSS/exercicios/ex009/index.html">Listas</a></h3>
+          <p>Listas numeradas, listas com marcadores e listas de definição.</p>
+        </div>
+      </li>
+      <li>
+        <code>ex010</code>
+        <div>
+          <h3><a href="HTML%20E%20CSS/exercicios/ex010/index.html">Links</a></h3>
+          <p>Links para outros sites, para download e entre as páginas do mesmo site.</p>
+        <p class="paginas">Páginas deste exercício: <a href="HTML%20E%20CSS/exercicios/ex010/index.html">Abrir</a> <a href="HTML%20E%20CSS/exercicios/ex010/pag002.html">Página 2</a> <a href="HTML%20E%20CSS/exercicios/ex010/noticias/pag003.html">Página 3</a></p>
+        </div>
+      </li>
+      <li>
+        <code>ex010b</code>
+        <div>
+          <h3><a href="HTML%20E%20CSS/exercicios/ex010b/index.html">Minhas redes sociais</a></h3>
+          <p>Uma página de redes sociais com links e imagens.</p>
+        </div>
+      </li>
+      <li>
+        <code>ex010c</code>
+        <div>
+          <h3><a href="HTML%20E%20CSS/exercicios/ex010c/index.html">Desafio da navegação</a></h3>
+          <p>Páginas ligadas entre si por um menu de links.</p>
+        <p class="paginas">Páginas deste exercício: <a href="HTML%20E%20CSS/exercicios/ex010c/index.html">Abrir</a> <a href="HTML%20E%20CSS/exercicios/ex010c/pag001.html">Página verde</a> <a href="HTML%20E%20CSS/exercicios/ex010c/pag002.html">Página amarela</a></p>
+        </div>
+      </li>
+      <li>
+        <code>ex010d</code>
+        <div>
+          <h3><a href="HTML%20E%20CSS/exercicios/ex010d/index.html">Lista de tags HTML</a></h3>
+          <p>Uma lista das tags de HTML com as abreviações explicadas.</p>
+        </div>
+      </li>
+      <li>
+        <code>ex011a</code>
+        <div>
+          <h3><a href="HTML%20E%20CSS/exercicios/ex011a/index.html">Mídias em HTML5</a></h3>
+          <p>Imagens que se adaptam ao tamanho da tela e áudio na página.</p>
+        <p class="paginas">Páginas deste exercício: <a href="HTML%20E%20CSS/exercicios/ex011a/index.html">Abrir</a> <a href="HTML%20E%20CSS/exercicios/ex011a/pag002.html">Imagens dinâmicas</a></p>
+        </div>
+      </li>
+      <li>
+        <code>ex012</code>
+        <div>
+          <h3><a href="HTML%20E%20CSS/exercicios/ex012/index.html">Vídeos</a></h3>
+          <p>Vídeo guardado no próprio site e vídeo do YouTube.</p>
+        </div>
+      </li>
+      <li>
+        <code>ex012b</code>
+        <div>
+          <h3><a href="HTML%20E%20CSS/exercicios/ex012b/index.html">Desafio dos vídeos</a></h3>
+          <p>Um site de cursos (HTML, JavaScript, Hardware e Python) com vídeos do YouTube e CSS externo.</p>
+        <p class="paginas">Páginas deste exercício: <a href="HTML%20E%20CSS/exercicios/ex012b/index.html">Abrir</a> <a href="HTML%20E%20CSS/exercicios/ex012b/pag001.html">HTML</a> <a href="HTML%20E%20CSS/exercicios/ex012b/pag002.html">JavaScript</a> <a href="HTML%20E%20CSS/exercicios/ex012b/pag003.html">Hardware</a> <a href="HTML%20E%20CSS/exercicios/ex012b/pag004.html">Python</a></p>
+        </div>
+      </li>
+      <li>
+        <code>ex013</code>
+        <div>
+          <h3><a href="HTML%20E%20CSS/exercicios/ex013/index.html">CSS dentro da tag</a></h3>
+          <p>O primeiro jeito de usar CSS: escrito direto na própria tag.</p>
+        </div>
+      </li>
+      <li>
+        <code>ex014</code>
+        <div>
+          <h3><a href="HTML%20E%20CSS/exercicios/ex014/index.html">CSS interno</a></h3>
+          <p>O segundo jeito: CSS escrito dentro da tag style, na mesma página.</p>
+        </div>
+      </li>
+      <li>
+        <code>ex015</code>
+        <div>
+          <h3><a href="HTML%20E%20CSS/exercicios/ex015/index.html">CSS externo</a></h3>
+          <p>O terceiro jeito: CSS num arquivo separado, ligado à página.</p>
+        <p class="paginas">Páginas deste exercício: <a href="HTML%20E%20CSS/exercicios/ex015/index.html">Abrir</a> <a href="HTML%20E%20CSS/exercicios/ex015/pagina02.html">Página 2</a></p>
+        </div>
+      </li>
+        </ol>
+      </section>
+
+      <section aria-labelledby="modulo2">
+        <h2 id="modulo2">Módulo 2: CSS mais a fundo</h2>
+        <p class="situacao">Em andamento. Novos exercícios entram aqui a cada aula.</p>
+        <ol>
+      <li>
+        <code>ex016</code>
+        <div>
+          <h3><a href="HTML%20E%20CSS/exercicios/ex016%20-%20M2/cor01.html">Cores e gradientes</a></h3>
+          <p>Cores por nome e por código, gradientes e um site de exemplo.</p>
+        <p class="paginas">Páginas deste exercício: <a href="HTML%20E%20CSS/exercicios/ex016%20-%20M2/cor01.html">Cores</a> <a href="HTML%20E%20CSS/exercicios/ex016%20-%20M2/cor02.html">Gradiente</a> <a href="HTML%20E%20CSS/exercicios/ex016%20-%20M2/cor03.html">Site de exemplo</a></p>
+        </div>
+      </li>
+      <li>
+        <code>ex017</code>
+        <div>
+          <h3><a href="HTML%20E%20CSS/exercicios/ex017/fonte01.html">Fontes e alinhamento</a></h3>
+          <p>Tamanho, peso e estilo da letra, Google Fonts e alinhamento do texto.</p>
+        <p class="paginas">Páginas deste exercício: <a href="HTML%20E%20CSS/exercicios/ex017/fonte01.html">Fontes</a> <a href="HTML%20E%20CSS/exercicios/ex017/fonte02.html">Alinhamentos</a></p>
+        </div>
+      </li>
+      <li>
+        <code>ex018</code>
+        <div>
+          <h3><a href="HTML%20E%20CSS/exercicios/ex018/fonte01.html">Fontes do Google e fonte própria</a></h3>
+          <p>Usar fontes do Google Fonts e carregar uma fonte do próprio computador.</p>
+        <p class="paginas">Páginas deste exercício: <a href="HTML%20E%20CSS/exercicios/ex018/fonte01.html">Google Fonts</a> <a href="HTML%20E%20CSS/exercicios/ex018/fonte02.html">Fonte própria</a></p>
+        </div>
+      </li>
+      <li>
+        <code>ex019</code>
+        <div>
+          <h3><a href="HTML%20E%20CSS/exercicios/ex019/index.html">Seletores com id e class</a></h3>
+          <p>Dar estilo a elementos específicos usando id e class.</p>
+        </div>
+      </li>
+      <li>
+        <code>ex020</code>
+        <div>
+          <h3><a href="HTML%20E%20CSS/exercicios/ex020/index.html">Pseudo-classes e pseudo-elementos</a></h3>
+          <p>Efeito ao passar o mouse (hover), links visitados e textos criados com before e after.</p>
+        <p class="paginas">Páginas deste exercício: <a href="HTML%20E%20CSS/exercicios/ex020/index.html">Links</a> <a href="HTML%20E%20CSS/exercicios/ex020/hover.html">Hover</a> <a href="HTML%20E%20CSS/exercicios/ex020/pseudoclasse.html">Pseudo-classe</a></p>
+        </div>
+      </li>
+        </ol>
+      </section>
+    </main>
+
+    <footer>
+      <p>Feito por Samuel Isaac Rodriguez Filgueira, estudante de desenvolvimento front-end em Manaus. <a href="https://www.linkedin.com/in/samuelfilgueira">LinkedIn</a> e <a href="https://github.com/samuelfilgueiradev">GitHub</a>.</p>
+      <p>O curso e os materiais de apoio, como logos e imagens usados nos exercícios, pertencem ao professor Gustavo Guanabara (Curso em Vídeo) e aos seus donos. O código dos exercícios foi escrito por mim.</p>
+    </footer>
+  </div>
+</body>
+</html>

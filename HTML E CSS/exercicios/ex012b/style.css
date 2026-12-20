@@ -1,0 +1,35 @@
+body {
+            background-color: #000000;
+            color: #ffffff;
+        }
+        .youtube-player {
+            
+            margin: 0 auto;
+            display: grid;
+            
+        
+        }
+        .caixa-videos {
+            width: fit-content;
+            margin: 0 auto;
+            display: grid;
+            grid-template-columns: repeat(2,  1fr);
+            gap: 8px;
+        }
+        .titulo {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+        }
+        .curso-completo {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+        }
+        a {
+            color: #ffffff;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+
+        }
